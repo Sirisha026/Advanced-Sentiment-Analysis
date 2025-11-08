@@ -76,13 +76,6 @@ User Input → Text Processing → AI Analysis → Visualization
 
 ## 🎮 Usage Examples
 
-### Alphabetical Mode
-```javascript
-1. Enter: "I love this amazing product!"
-2. Click: "Analyze Text"
-3. Get: POSITIVE (85%), Joy (90%), ["love", "amazing", "product"]
-```
-
 ### Sign Mode (Gesture Drawing)
 ```javascript
 1. Switch to "Sign Mode"
